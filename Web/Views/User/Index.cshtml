@@ -1,0 +1,12 @@
+@model IEnumerable<DAL.Models.User>
+
+@{
+    viewData["Title"] = "Users";
+}
+
+<h1>Users</h1>
+
+@foreach (var user in Model)
+{
+    <p>@user.Name, @user.Email</p>
+}
